@@ -25,7 +25,7 @@ I have a keen interest in system architecture, automated messaging gateways, rea
 ## Tech Stack
 
 <details open>
-<summary><b>Programming Languages</b></summary>
+<summary><b>Programming Languages.</b></summary>
 <br>
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
