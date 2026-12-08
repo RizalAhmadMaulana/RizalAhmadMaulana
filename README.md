@@ -50,7 +50,7 @@ I have a keen interest in system architecture, automated messaging gateways, rea
 </details>
 
 <details>
-<summary><b>Web & Backend Development</b></summary>
+<summary><b>Web & Backend Development.</b></summary>
 <br>
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
