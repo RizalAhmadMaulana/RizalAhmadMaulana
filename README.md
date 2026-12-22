@@ -38,7 +38,7 @@ I have a keen interest in system architecture, automated messaging gateways, rea
 </details>
 
 <details>
-<summary><b>Odoo ERP & Enterprise Integration</b></summary>
+<summary><b>Odoo ERP & Enterprise Integration.</b></summary>
 <br>
 
 ![Odoo](https://img.shields.io/badge/Odoo_Community-714B67?style=for-the-badge&logo=odoo&logoColor=white)
